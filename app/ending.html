@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>개발천하 : 엔딩</title>
+
+  <!-- 공통 레이아웃 -->
+  <link rel="stylesheet" href="./layout.css" />
+  <script defer src="./layout.js"></script>
+
+  <!-- 페이지 전용 -->
+  <link rel="stylesheet" href="./ending.css" />
+  <script defer src="./ending.js"></script>
+</head>
+
+<body>
+  <aside id="menu-bar">
+    <div class="menu-inner">
+      <h3>메뉴</h3>
+      <hr>
+      <a href="./home.html">HOME</a>
+      <a href="./insertPlayer.html">게임시작</a>
+      <a href="./ranking.html">랭킹</a>
+    </div>
+  </aside>
+
+  <div id="app">
+    <header id="topbar">
+      <div class="logo-box">
+          <a href="./home.html" class="logo-box">
+    <img src="../static/로고.png" alt="개발천하 로고">
+  </a>
+      </div>
+      <h2 class="title">개발천하 : 개발황제의 탄생</h2>
+    </header>
+
+    <main id="content">
+      <div id="ending-wrap">
+
+        <section id="endingTitleBox">
+          <h2 id="endingTitleText">엔딩 제목</h2>
+          <p id="endingSubText">엔딩을 수집했습니다.</p>
+        </section>
+
+        <section id="endingBody">
+          <div id="endingImageBox">
+            <!-- 이미지가 없으면 기본 박스로 보임 -->
+            <div id="endingImage"></div>
+          </div>
+
+          <div id="endingInfoBox">
+            <div id="endingScoreBox">
+              <h3>당신의 점수</h3>
+              <p><span id="endingScoreText">0</span> 점</p>
+            </div>
+
+            <div id="endingNarrBox">
+              <h3>엔딩 설명</h3>
+              <p id="endingNarrText">설명 출력</p>
+            </div>
+
+            <div id="endingBtnBox">
+              <button id="goRankingBtn">랭킹 보기</button>
+              <button id="restartBtn" onclick="location.href='./home.html'">다시 시작</button>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+</body>
+</html>

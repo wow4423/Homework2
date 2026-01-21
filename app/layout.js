@@ -1,9 +1,15 @@
-const asideTag = document.querySelector("#menu-bar");
+// layout.js
+// 메뉴바 펼침/접힘
 
-asideTag.addEventListener("mouseenter", function () {
-  asideTag.classList.add("active");
-});
+const menuBar = document.querySelector("#menu-bar");
 
-asideTag.addEventListener("mouseleave", function () {
-  asideTag.classList.remove("active");
-});
+// 혹시 페이지에 메뉴바가 없는 경우도 있을 수 있어서 안전하게 처리
+if (menuBar) {
+  menuBar.addEventListener("mouseenter", function () {
+    menuBar.classList.add("active");
+  });
+
+  menuBar.addEventListener("mouseleave", function () {
+    menuBar.classList.remove("active");
+  });
+}

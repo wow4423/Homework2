@@ -41,8 +41,8 @@
 
 .choice-btn {
   display: block;
-  width: 80%;
-  max-width: 420px;
+  width: 100%;
+  max-width: 600px;
   margin: 12px auto;
 
   padding: 14px;
@@ -76,4 +76,16 @@
   content: "";
   display: block;
   margin-top: 24px;
+}
+
+.var-name {
+  font-size: 1.15em;
+  font-weight: 700;
+  color: #ff8a00; /* 주황 */
+}
+
+.var-hobby {
+  font-size: 1.15em;
+  font-weight: 700;
+  color: hotpink; /* 핫핑크 */
 }

@@ -44,65 +44,65 @@ const STORY = {
   1: {
     title: "EP1. 개발자 D+1",
     scenes: [
-      "<b>{name}</b>은 성실히 회사를 다니다가 결혼을 위해 〈나는 SOLO: 개발자 특집〉에 출연했다.\n자기소개 시간. “취미는 {hobby}입니다!!”를 외쳤고,\n전국 {hobby} 반대파가 결집해 언론플레이를 시작했다.\n결국 {name}은 퇴사하고 개발자의 길을 걷게 되었다.",
-      "KH정보교육원 첫날, 원드래곤 강사님과 강의실에 들어가다 정면충돌!\n강사님의 책과 {name}의 노트가 섞이며\n“JDBC가 섞인 연애상담서”, “IF문으로 고백하는 법” 같은 혼종이 탄생했다.\n이 상황… 당신의 선택은?"
+      "{name}은 성실히 직장을 다니다 결혼을 위해〈나는 SOLO: 연상연하 특집〉에 출연했다.\n자기소개 시간. “취미는 {hobby} 입니다!!”를 외쳤고,\n전국 {hobby} 반대파가 결집해 언론플레이를 시작했다.\n결국 {name}은 악플을 이기지 못하고 퇴사 후 개발자의 길을 걷게 되었다.",
+      "KH정보교육원 강의 첫날, 담당강사인 원드래곤 강사님과 강의실에 들어가다 정면충돌!! \n강사님의 책과 {name} 의 노트가 섞이며\n“JDBC가 섞인 연애상담서”, “IF문으로 고백공격하는 법” 같은 샤갈 혼종이 탄생했다.\n이 상황... 어떻게 해야할까?"
     ],
     choices: [
-      { text: "첫날부터 망했다! 얼굴 가리고 도망친다", score: 15, next: 2 },
-      { text: "강사님과 함께 책을 줍고 정리한다", score: 10, ending: "E01" },
-      { text: "강사님을 전방미주시로 고소한다", score: 5, ending: "E02" }
+      { text: "첫날부터 조졌다!! 얼굴을 노트로 가리고 도망친다!", score: 15, next: 2 },
+      { text: "강사님과 함께 책을 줍고 정리한다.", score: 10, ending: "E01" },
+      { text: "만만하게 보이지 않기 위해 강사님을 전방미주시로 고소한다", score: 5, ending: "E02" }
     ]
   },
 
   2: {
-    title: "EP2. 도망친 개발자 & 비장의 코드 시험",
+    title: "EP2. 원드래곤의 코딩 테스트",
     scenes: [
-      "도망간 {name}은 다행히 잡히지 않았다.\n원드래곤은 멀리서 “카아악—” 울부짖었지만,\n{name}은 탁월한 {hobby} 솜씨로 위기를 극복했다.\n(하늘에서 자막이 떨어진다: “취미가 생존기를 좌우합니다”)",
-      "강의 시작 2개월.\n원드래곤: “이제 검증할 시간이다! 타앗!! 내 비장의 코드 문제를 풀 자 누구인가!”\n근데 칠판이 아니라… 원드래곤의 이마에 코드가 떠 있다.\n(이마 IDE, 실시간 에러 표시)\n당신의 선택은?"
+      "도망간 {name}은 다행히 잡히지 않았다.\n 원드래곤은 멀리서 “카아악—” 울부짖었지만,\n{name}은 탁월한 {hobby} 솜씨로 위기를 극복했다.\n다행히 내 얼굴은 못본 듯 하다..",
+      "강의가 시작된 지 2개월이 지났다.\n원드래곤: “이제 검증할 시간이다! 타앗!! 내 비장의 코드 문제를 풀 자 누구인가!”\n원드래곤은 화면공유를 통해 문제를 하나 공유했다..\n꽤나 어려운 문제 같다..\n당신의 선택은?"
     ],
     choices: [
-      { text: "“제가 풀겠습니다!”라며 앞으로 나간다", score: 10, ending: "E04" },
-      { text: "“그 문제엔 허점이 있어요”라고 지적한다", score: 15, next: 3 },
-      { text: "조용히 있는다. 누가 하겠지", score: 5, ending: "E05" }
+      { text: "“그 문제 내가 풀지요!”라며 자신있게 앞으로 나간다.", score: 10, ending: "E04" },
+      { text: "“잠깐! 문제엔 허점이 있어요”라고 일단 지적질을 한다.", score: 15, next: 3 },
+      { text: "조용히 있는다. 누군가 하겠지..", score: 5, ending: "E05" }
     ]
   },
 
   3: {
-    title: "EP3. 원드래곤 본색 & 즉석 전투",
+    title: "EP3. 전투의 추억",
     scenes: [
-      "원드래곤: “{name}…! 제법이군. 이걸 간파하다니!”\n그는 본색을 드러내며 키보드를 꺼내 들고 달려든다.\n키보드에서 “타닥타닥”이 아니라 “콰쾅콰쾅” 소리가 난다. (물리 키보드)",
-      "일촉즉발!\n{name}은 갑자기 {hobby}를 하기 시작했다.\n원드래곤: “뭐… 뭐지? 저건… 취미의 패링??”\n이제 당신의 선택은?"
+      "원드래곤: “호오..{name}…! 제법이군. 이걸 간파하다니! 너 아주 재미있구나!”\n그는 본색을 드러내며 키보드를 꺼내 들고 달려든다.\n 자세히 보니 키보드에 철퇴가 달려있다?!",
+      "일촉즉발!\n{name}은 갑자기 {hobby}를 하기 시작했다.\n원드래곤은 당황한 듯 멈춰섰다! “뭐… 뭐지? 갑자기 굿이라도 하는거야 ??”\n이제 당신의 선택은?"
     ],
     choices: [
-      { text: "연속공격이 유효! {hobby} 연타!", score: 5, ending: "E06" },
-      { text: "주머니의 두쫀쿠를 던진다", score: 10, ending: "E07" },
-      { text: "“제가 참한 여성분을 아는데요” 소개팅 패치", score: 15, next: 4 }
+      { text: "다시 한번 {hobby}를 한다! 당황하면 빈틈이 있겠지!", score: 5, ending: "E06" },
+      { text: "마침 주머니에 있는 두쫀쿠를 던져서 방심하게 만든다!", score: 10, ending: "E07" },
+      { text: "“제가 참한 여성분을 아는데요..” 소개팅을 주선한다!", score: 15, next: 4 }
     ]
   },
 
   4: {
-    title: "EP4. 전 여친 난입 & 교회화 테러",
+    title: "EP4. 돌아온 그녀",
     scenes: [
-      "{name}씨… 제가 잠깐 정신줄을 놨던 것 같네요.\n원드래곤은 차분한 톤으로 핸드폰을 내민다.\n“그분 전화번호를… 주시죠.”\n(닉네임: “원드래곤(진심)”)",
-      "그때 문이 박살나며 전 여자친구 난입!\n“나를 잊은 거니!!! 이곳을 교회로 만들어버리겠어!!!”\n컴퓨터를 십자가로 박살내기 시작한다.\n{name}의 선택은?"
+      "{name}씨. 제가 잠깐 정신줄을 놨던 것 같네요.\n원드래곤은 차분한 톤으로 핸드폰을 내민다.\n“어서 그 분..전화번호를...”\n원드래곤은 그 어느때보다 진심인 것 같다!",
+      "하지만 그때!!! 문이 박살나며 전 여자친구가 난입했다!\n“나를 잊은 거니! 그런거니! 젠장! 이곳을 교회로 만들어버리겠어!!!”\n갑자기 컴퓨터를 십자가로 박살내기 시작한다.\n{name}의 선택은?"
     ],
     choices: [
-      { text: "몰래 짠 미완성 전투 프로그램을 실행한다", score: 10, ending: "E10" },
-      { text: "진정하세요! 두쫀쿠 드세요!", score: 15, next: 5 },
-      { text: "가방의 호신용 스프레이로 제압한다", score: 5, ending: "E09" }
+      { text: "수업 내내 몰래 짜왔던 미완성 전투 프로그램을 실행한다!", score: 10, ending: "E10" },
+      { text: "“일단 진정하시죠!”라며 두쫀쿠를 내민다!", score: 15, next: 5 },
+      { text: "가방에 두었던 호신용 스프레이로 제압한다!", score: 5, ending: "E09" }
     ]
   },
 
   5: {
-    title: "EP5. 두쫀쿠 각성 & 최종 선택",
+    title: "마지막 장. 나의 선택은 이것이다...",
     scenes: [
-      "“두쫀쿠…?”\n{name}이 내민 두쫀쿠 소리에 전 여자친구의 눈이 뒤집힌다.\n두쫀쿠를 삽시간에 먹어치운다.",
-      "전 여자친구: “맛… 미!!!”\n눈에서 고출력 레이저빔이 쏟아진다.\n학원이 무너질 위기!\n{name}의 최종 선택은?"
+      "“두쫀쿠…?”\n{name}이 내민 두쫀쿠에 전 여자친구의 눈이 뒤집힌다.\n두쫀쿠를 삽시간에 먹어치웠다.",
+      "전 여자친구: “맛… 味!!!”\n눈에서 고출력 레이저빔이 쏟아내기 시작했다.\n이대로 있다간 학원이 무너질 위기!!\n{name}의 최종 선택은?"
     ],
     choices: [
-      { text: "마지막 두쫀쿠를 입으로 던진다", score: 5, ending: "E11" },
-      { text: "마지막 코드를 완성하고 실행한다", score: 15, ending: "E13" },
-      { text: "빛에 이끌려 진심 {hobby}를 한다", score: 10, ending: "E12" }
+      { text: "에라..! 마지막 남은 두쫀쿠를 그녀의 입으로 던진다.", score: 5, ending: "E11" },
+      { text: "미완성이었던 나의 마지막 코드를 완성하고 실행한다", score: 15, ending: "E13" },
+      { text: "이 곳이 나의 마지막 스테이지라면...고출력 레이저에 몸을 맡기고 {hobby}를 한다", score: 10, ending: "E12" }
     ]
   }
 };
@@ -130,7 +130,7 @@ let currentEpisode = 1;
 init();
 
 function init() {
-  // 여기서 이어하기를 만들고 싶으면 localStorage에 currentEpisode 저장해도 됨
+  
   loadEpisode(currentEpisode);
 
   // 이벤트 연결
@@ -154,8 +154,8 @@ function loadEpisode(epNum) {
 
   episodeTitleEl.innerText = ep.title;
 
-  sceneText1.innerText = replaceVars(ep.scenes[0]);
-  sceneText2.innerText = replaceVars(ep.scenes[1]);
+  sceneText1.innerHTML = replaceVars(ep.scenes[0]);
+    sceneText2.innerHTML = replaceVars(ep.scenes[1]);
 
   // 씬/선택지 UI 초기화
   resetUI();
@@ -184,7 +184,7 @@ function setChoiceTexts() {
 
   choiceBtns.forEach((btn, i) => {
     const text = replaceVars(choices[i].text);
-    btn.innerText = `[${i + 1}] ${text}`;
+    btn.innerHTML = `[${i + 1}] ${text}`;
   });
 }
 
@@ -249,6 +249,6 @@ function handleChoice(choiceIndex) {
 // =======================
 function replaceVars(text) {
   return text
-    .replaceAll("{name}", playerName)
-    .replaceAll("{hobby}", playerHobby);
+    .replaceAll("{name}", `<span class="var-name">${playerName}</span>`)
+    .replaceAll("{hobby}", `<span class="var-hobby">${playerHobby}</span>`);
 }

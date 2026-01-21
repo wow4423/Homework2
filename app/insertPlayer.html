@@ -9,44 +9,46 @@
   <link rel="stylesheet" href="./layout.css" />
   <script defer src="./layout.js"></script>
 
-  <!-- 페이지 전용 (선택) -->
+  <!-- 페이지 전용 -->
   <link rel="stylesheet" href="./insertPlayer.css" />
   <script defer src="./insertPlayer.js"></script>
 </head>
 
 <body>
   <aside id="menu-bar">
-  <div class="menu-inner">
-    <h3>메뉴</h3>
-    <hr>
-    <a href="./home.html">HOME</a>
-
-    <a href="./insertPlayer.html" >게임시작</a>
-
-    <a href="./ranking.html">랭킹</a>
-
-  </div>
-</aside>
+    <div class="menu-inner">
+      <h3>메뉴</h3>
+      <hr>
+      <a href="./home.html">HOME</a>
+      <a href="./insertPlayer.html">게임시작</a>
+      <a href="./ranking.html">랭킹</a>
+    </div>
+  </aside>
 
   <div id="app">
     <header id="topbar">
-      <div class="logo-box">로고</div>
+      <div class="logo-box">
+          <a href="./home.html" class="logo-box">
+    <img src="../static/로고.png" alt="개발천하 로고">
+  </a>
+      </div>
       <h2 class="title">개발천하 : 개발황제의 탄생</h2>
     </header>
 
     <main id="playerinfo">
-  <form action="플레이어 정보를 받을 서버주소" onsubmit="return false">
-            <h2> 플레이어 정보 등록하기</h2>
-            <h4> 정보를 입력하세요.</h4>
-            <label>플레이어 이름</label>
-            <input type="text" name="name" placeholder="플레이어 이름을 입력하세요">
-            <br>
-            <label>취미</label>
-            <input type="text" name="hobby" placeholder="좋아하는 취미활동을 입력하세요">
-            <br>
-            <input type="submit" value="시작하기" onclick="insertPlayer();">
-        </form>
-</main>
+      <form id="playerForm">
+        <h2>플레이어 정보 등록하기</h2>
+        <h4>정보를 입력하세요.</h4>
+
+        <label for="playerName">플레이어 이름</label>
+        <input type="text" id="playerName" placeholder="플레이어 이름을 입력하세요">
+
+        <label for="playerHobby">취미</label>
+        <input type="text" id="playerHobby" placeholder="좋아하는 취미활동을 입력하세요">
+
+        <input type="submit" value="시작하기">
+      </form>
+    </main>
   </div>
 </body>
 </html>

@@ -1,6 +1,6 @@
 /* layout.css */
+/* 공통 레이아웃 + 메뉴바 + 상단바 */
 
-/* 폰트는 이미 쓰고 있으니 유지 OK */
 @font-face {
   font-family: 'DnfTemperedBlade';
   src: url('//cdn.df.nexon.com/img/common/font/DNFForgedBlade-Light.otf') format('opentype');
@@ -30,12 +30,13 @@ body {
   font-weight: 500;
 
   display: grid;
-  grid-template-columns: auto 1fr; /* ✅ aside 폭을 따라감 */
+  grid-template-columns: auto 1fr;
 
   background-color: #f2f2f2;
   min-height: 100vh;
 }
 
+/* ===== 메뉴바 ===== */
 #menu-bar {
   height: 100vh;
   background-color: lightskyblue;
@@ -50,20 +51,18 @@ body {
 }
 
 #menu-bar a {
-  display: block;   
+  display: block;
   color: #111;
   text-decoration: none;
   padding: 8px;
   border-radius: 10px;
 }
 
-/* ✅ 글자 영역은 기본적으로 안 보이게 */
 #menu-bar .menu-inner {
   visibility: hidden;
-  transition: 0s;        /* 글자는 애니메이션 안 줌 */
 }
 
-/* ✅ 열릴 때 폭 먼저 늘어나고, 글자는 조금 뒤에 보이게 */
+/* 메뉴 열림 상태 */
 #menu-bar.active {
   width: 200px;
   padding: 12px;
@@ -71,12 +70,10 @@ body {
 
 #menu-bar.active .menu-inner {
   visibility: visible;
-  transition-delay: 0.15s;  /* ✅ 폭이 어느 정도 열린 뒤 표시 */
 }
 
-/* ===== 오른쪽 전체 영역 ===== */
+/* ===== 오른쪽 앱 영역 ===== */
 #app {
-  /* ✅ 배운 grid로 위(header) 아래(main) */
   display: grid;
   grid-template-rows: 100px 1fr;
 
@@ -119,7 +116,7 @@ body {
   font-size: 22px;
 }
 
-/* 메인(게임 영역) */
+/* 공통 컨텐츠 박스 */
 #content {
   margin-top: 16px;
 
@@ -131,3 +128,9 @@ body {
   box-sizing: border-box;
 }
 
+/* 로고 이미지 */
+.logo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;   /* ⭐ 비율 유지 (절대 안 찌그러짐) */
+}

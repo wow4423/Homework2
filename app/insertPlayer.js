@@ -1,36 +1,48 @@
-function insertPlayer() {
-  const name = document.querySelector("input[name=name]").value;
-  const hobby = document.querySelector("input[name=hobby]").value;
+// insertPlayer.js
+// 플레이어 등록 -> localStorage 저장 -> 게임 화면으로 이동
 
-  if (!name || !hobby) {
+const form = document.querySelector("#playerForm");
+const nameInput = document.querySelector("#playerName");
+const hobbyInput = document.querySelector("#playerHobby");
+
+form.addEventListener("submit", function (e) {
+  e.preventDefault();
+  insertPlayer();
+});
+
+function insertPlayer() {
+  const name = nameInput.value.trim();
+  const hobby = hobbyInput.value.trim();
+
+  // 입력 확인
+  if (name === "" || hobby === "") {
     alert("이름과 취미를 모두 입력하세요!");
     return;
   }
 
-  const result = confirm("게임을 시작하시겠습니까?");
-  if (!result) {
-    return; // 아니오면 여기서 끝 (저장 안 함)
+  // 시작 확인
+  if (!confirm("게임을 시작하시겠습니까?")) {
+    return;
   }
 
-  const playerVo = {
+  const player = {
     name: name,
     hobby: hobby,
-    createdAt: new Date(),
     score: 0,
-    endingList: []
+    endingList: [],
+    createdAt: new Date().toISOString()
   };
 
-  let arr = JSON.parse(localStorage.getItem("playerList"));
-  if (!arr) {
-    arr = [];
+  // 기존 목록 불러오기
+  let playerList = JSON.parse(localStorage.getItem("playerList"));
+  if (playerList === null) {
+    playerList = [];
   }
 
-  arr.push(playerVo);
-  localStorage.setItem("playerList", JSON.stringify(arr));
+  // 저장
+  playerList.push(player);
+  localStorage.setItem("playerList", JSON.stringify(playerList));
+  localStorage.setItem("currentPlayer", JSON.stringify(player));
 
-  /* ⭐ 현재 플레이어 저장 (이게 핵심) */
-localStorage.setItem("currentPlayer", JSON.stringify(playerVo));
-
-  alert("플레이어가 등록되었습니다!");
   location.href = "./playGame.html";
 }

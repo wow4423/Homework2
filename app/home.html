@@ -7,6 +7,7 @@
 
   <!-- 공통 레이아웃 -->
   <script defer src="./layout.js"></script>
+  <link rel="stylesheet" href="./layout.css" />
 
   <!-- 페이지 전용 (선택) -->
   <link rel="stylesheet" href="./home.css" />
@@ -28,13 +29,17 @@
 
   <div id="app">
     <header id="topbar">
-      <div class="logo-box">로고</div>
+      <div class="logo-box">
+          <a href="./home.html" class="logo-box">
+    <img src="../static/로고.png" alt="개발천하 로고">
+  </a>
+      </div>
       <h2 class="title">개발천하 : 개발황제의 탄생</h2>
     </header>
 
     <main id="content" class="home-main">
   <div class="home-overlay">
-    <button class="start-btn" id="gameStartBtn" onclick="location.href='./insertPlayer.html'">GAME START</button>
+    <button id="gameStartBtn" onclick="location.href='./insertPlayer.html'">GAME START</button>
   </div>
 </main>
   </div>

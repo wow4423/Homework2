@@ -1,0 +1,136 @@
+/* ending.css */
+
+#ending-wrap {
+  height: 100%;
+}
+
+/* 제목 영역 */
+#endingTitleBox {
+  background: white;
+  border: 2px solid #ddd;
+  border-radius: 16px;
+  padding: 18px 20px;
+  box-sizing: border-box;
+  margin-bottom: 16px;
+}
+
+#endingTitleText {
+  margin: 0 0 6px 0;
+  font-size: 1.8em;
+}
+
+#endingSubText {
+  margin: 0;
+  color: #666;
+}
+
+/* 본문 2열 */
+#endingBody {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+/* 이미지 박스 */
+#endingImageBox {
+  background: white;
+  border: 2px solid #ddd;
+  border-radius: 16px;
+  padding: 16px;
+  box-sizing: border-box;
+  min-height: 420px;
+}
+
+#endingImage {
+  width: 100%;
+  height: 100%;
+  min-height: 380px;
+
+  border-radius: 14px;
+  border: 2px dashed #ccc;
+
+  background-color: #f5f5f5;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* 정보 박스 */
+#endingInfoBox {
+  background: white;
+  border: 2px solid #ddd;
+  border-radius: 16px;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+#endingScoreBox h3,
+#endingNarrBox h3 {
+  margin: 0 0 10px 0;
+}
+
+#endingScoreBox p {
+  margin: 0 0 18px 0;
+  font-size: 1.3em;
+}
+
+#endingScoreText {
+  font-weight: 700;
+  color: #b93814;
+}
+
+/* 설명 가독성 */
+#endingNarrText {
+  margin: 0;
+  font-size: 1.05em;
+  line-height: 1.7;
+  white-space: pre-line; /* \n 줄바꿈 유지 */
+  letter-spacing: 0.02em;
+}
+
+/* 버튼 */
+#endingBtnBox {
+  margin-top: 22px;
+  display: flex;
+  gap: 12px;
+}
+
+#endingBtnBox button {
+  flex: 1;
+  height: 52px;
+  border-radius: 12px;
+  border: 2px solid #ccc;
+  background: #f2f2f2;
+  cursor: pointer;
+  font-size: 1.05em;
+  transition: 0.2s;
+  font-family: 'DnfTemperedBlade';
+}
+
+#goRankingBtn {
+  background: #222;
+  color: white;
+  border-color: #222;
+}
+
+#goRankingBtn:hover {
+  background: #000;
+}
+
+#restartBtn:hover {
+  background: #e04a1f;
+  color: white;
+  border-color: #e04a1f;
+}
+
+/* (선택) 이름/취미 강조가 엔딩 설명에도 적용되게 */
+.var-name {
+  font-size: 1.15em;
+  font-weight: 700;
+  color: #ff8a00;
+}
+.var-hobby {
+  font-size: 1.15em;
+  font-weight: 700;
+  color: hotpink;
+}

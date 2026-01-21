@@ -1,137 +1,6 @@
-/* layout.css */
+/* home.css */
+/* HOME 화면 전용 */
 
-/* 폰트는 이미 쓰고 있으니 유지 OK */
-@font-face {
-  font-family: 'DnfTemperedBlade';
-  src: url('//cdn.df.nexon.com/img/common/font/DNFForgedBlade-Light.otf') format('opentype');
-  font-weight: 300;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'DnfTemperedBlade';
-  src: url('//cdn.df.nexon.com/img/common/font/DNFForgedBlade-Medium.otf') format('opentype');
-  font-weight: 500;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'DnfTemperedBlade';
-  src: url('//cdn.df.nexon.com/img/common/font/DNFForgedBlade-Bold.otf') format('opentype');
-  font-weight: 700;
-  font-display: swap;
-}
-
-html, body {
-  margin: 0;
-  padding: 0;
-}
-
-body {
-  font-family: 'DnfTemperedBlade';
-  font-weight: 500;
-
-  display: grid;
-  grid-template-columns: auto 1fr; /* ✅ aside 폭을 따라감 */
-
-  background-color: #f2f2f2;
-  min-height: 100vh;
-}
-
-#menu-bar {
-  height: 100vh;
-  background-color: lightskyblue;
-  border-right: 2px solid lightcoral;
-
-  width: 24px;
-  padding: 6px 4px;
-  box-sizing: border-box;
-
-  overflow: hidden;
-  transition: 0.6s;
-}
-
-#menu-bar a {
-  display: block;   
-  color: #111;
-  text-decoration: none;
-  padding: 8px;
-  border-radius: 10px;
-}
-
-/* ✅ 글자 영역은 기본적으로 안 보이게 */
-#menu-bar .menu-inner {
-  visibility: hidden;
-  transition: 0s;        /* 글자는 애니메이션 안 줌 */
-}
-
-/* ✅ 열릴 때 폭 먼저 늘어나고, 글자는 조금 뒤에 보이게 */
-#menu-bar.active {
-  width: 200px;
-  padding: 12px;
-}
-
-#menu-bar.active .menu-inner {
-  visibility: visible;
-  transition-delay: 0.15s;  /* ✅ 폭이 어느 정도 열린 뒤 표시 */
-}
-
-/* ===== 오른쪽 전체 영역 ===== */
-#app {
-  /* ✅ 배운 grid로 위(header) 아래(main) */
-  display: grid;
-  grid-template-rows: 100px 1fr;
-
-  padding: 16px;
-  box-sizing: border-box;
-}
-
-/* 상단바 */
-#topbar {
-  background-color: white;
-  border: 2px solid #ddd;
-  border-radius: 16px;
-
-  padding: 16px;
-  box-sizing: border-box;
-
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-
-/* 로고 박스 */
-.logo-box {
-  width: 60px;
-  height: 60px;
-  background-color: #eee;
-  border: 2px solid #ddd;
-  border-radius: 14px;
-
-  display: flex;
-  justify-content: center;
-  align-items: center;
-
-  font-weight: 700;
-}
-
-/* 타이틀 */
-.title {
-  margin: 0;
-  font-size: 22px;
-}
-
-/* 메인(게임 영역) */
-#content {
-  margin-top: 16px;
-
-  background-color: white;
-  border: 2px solid #ddd;
-  border-radius: 16px;
-
-  padding: 20px;
-  box-sizing: border-box;
-}
-
-/* ===== HOME 메인 배경 ===== */
 .home-main {
   position: relative;
 
@@ -144,7 +13,6 @@ body {
   border-radius: 16px;
   overflow: hidden;
 
-  /* ⭐ 핵심: 천천히 움직이게 */
   transition: background-position 1.2s ease;
 }
 
@@ -152,7 +20,6 @@ body {
   background-position: 52% 0%;
 }
 
-/* ===== 어두운 오버레이 (글자/버튼 가독성용) ===== */
 .home-overlay {
   position: absolute;
   left: 0;
@@ -161,10 +28,8 @@ body {
   width: 100%;
   height: 100%;
 
-  /* 살짝 어둡게 */
   background-color: rgba(0, 0, 0, 0.433);
 
-  /* 버튼 하단 중앙 배치 */
   display: flex;
   justify-content: center;
   align-items: flex-end;
@@ -174,23 +39,25 @@ body {
 }
 
 #gameStartBtn {
-    width: 250px;
-    height: 80px;
-    background-color: #b93814;
-    font-size: 2em;
-    font-family: 'DnfTemperedBlade';
-    border: 2px solid lightcoral;
-    border-radius: 15px;
-    color: white;
-    cursor: pointer;
+  width: 250px;
+  height: 80px;
 
-    /* ⭐ 애니메이션 준비 */
-    transition: 0.25s;
+  background-color: #b93814;
+  color: white;
+
+  font-size: 2em;
+  font-family: 'DnfTemperedBlade';
+
+  border: 2px solid lightcoral;
+  border-radius: 15px;
+
+  cursor: pointer;
+  transition: 0.25s;
 }
 
 #gameStartBtn:hover {
-    background-color: #e04a1f;     /* 색 더 강하게 */
-    transform: scale(1.05);        /* 살짝 커짐 */
-    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+  background-color: #e04a1f;
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.4);
 }
 
