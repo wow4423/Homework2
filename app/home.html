@@ -6,12 +6,10 @@
   <title>개발천하 : 개발황제의 탄생</title>
 
   <!-- 공통 레이아웃 -->
-  <link rel="stylesheet" href="./layout.css" />
   <script defer src="./layout.js"></script>
 
   <!-- 페이지 전용 (선택) -->
-  <link rel="stylesheet" href="./game.css" />
-  <script defer src="./game.js"></script>
+  <link rel="stylesheet" href="./home.css" />
 </head>
 
 <body>
@@ -21,7 +19,7 @@
     <hr>
     <a href="./home.html">HOME</a>
 
-    <a href="./play.html">게임시작</a>
+    <a href="./insertPlayer.html" >게임시작</a>
 
     <a href="./ranking.html">랭킹</a>
 
@@ -36,7 +34,7 @@
 
     <main id="content" class="home-main">
   <div class="home-overlay">
-    <button class="start-btn">게임 시작</button>
+    <button class="start-btn" id="gameStartBtn" onclick="location.href='./insertPlayer.html'">GAME START</button>
   </div>
 </main>
   </div>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>개발천하 : 개발황제의 탄생</title>
+
+  <!-- 공통 레이아웃 -->
+<link rel="stylesheet" href="./layout.css" />
+  <script defer src="./layout.js"></script>
+
+  <!-- 페이지 전용 (선택) -->
+  <link rel="stylesheet" href="./playGame.css" />
+  <script defer src="./playGame.js"></script>
+</head>
+
+<body>
+  <aside id="menu-bar">
+  <div class="menu-inner">
+    <h3>메뉴</h3>
+    <hr>
+    <a href="./home.html">HOME</a>
+
+    <a href="./insertPlayer.html" >게임시작</a>
+
+    <a href="./ranking.html">랭킹</a>
+
+  </div>
+</aside>
+
+  <div id="app">
+    <header id="topbar">
+      <div class="logo-box">로고</div>
+      <h2 class="title">개발천하 : 개발황제의 탄생</h2>
+    </header>
+
+    <main id="content">
+  <div id="monitor">
+
+    <!-- 에피소드 제목 -->
+    <section id="epinfo">
+      <h2 id="episodeTitle">EP1. 나는솔로 입궁</h2>
+    </section>
+
+    <!-- 씬 카드 영역 -->
+    <section id="scene-area">
+
+      <!-- SCENE 1 -->
+      <article class="scene-card blur" id="scene1">
+        <p id="sceneText1">
+          씬 1 내용 출력
+        </p>
+      </article>
+
+      <!-- SCENE 2 -->
+      <article class="scene-card blur hidden" id="scene2">
+        <p id="sceneText2">
+          씬 2 내용 출력
+        </p>
+      </article>
+
+    </section>
+
+    <!-- 선택지 -->
+    <section id="selections" class="hidden">
+      <h3>당신의 선택은?</h3>
+      <button class="choice-btn" data-choice="0">선택 1</button>
+      <button class="choice-btn" data-choice="1">선택 2</button>
+      <button class="choice-btn" data-choice="2">선택 3</button>
+    </section>
+
+  </div>
+</main>
+
+  </div>
+</body>
+</html>

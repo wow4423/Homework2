@@ -131,38 +131,3 @@ body {
   box-sizing: border-box;
 }
 
-/* ===== HOME 메인 배경 ===== */
-.home-main {
-  position: relative;
-
-  /* 🔥 배경 이미지 */
-  background-image: url("../static/메인이미지.png");
-  background-size: cover;        /* 영역 꽉 채우기 */
-  background-position: center 10%;   /* 가운데 기준 */
-  background-repeat: no-repeat;
-
-  min-height: 100%;
-  border-radius: 16px;
-  overflow: hidden;
-}
-
-/* ===== 어두운 오버레이 (글자/버튼 가독성용) ===== */
-.home-overlay {
-  position: absolute;
-  left: 0;
-  top: 0;
-
-  width: 100%;
-  height: 100%;
-
-  /* 살짝 어둡게 */
-  background-color: rgba(0, 0, 0, 0.433);
-
-  /* 버튼 하단 중앙 배치 */
-  display: flex;
-  justify-content: center;
-  align-items: flex-end;
-
-  padding-bottom: 60px;
-  box-sizing: border-box;
-}

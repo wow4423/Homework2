@@ -1,0 +1,79 @@
+.scene-card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 20px;
+
+  cursor: pointer;
+  transition: 0.6s;
+
+  opacity: 1;
+  filter: blur(0);
+  transform: translateY(0);
+}
+
+.scene-card.blur {
+  filter: blur(6px);
+  opacity: 0.25;
+  transform: translateY(30px);
+}
+
+.scene-card.active {
+  filter: blur(0);
+  opacity: 1;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  transform: translateY(0);
+}
+
+.hidden {
+  display: none;
+}
+
+#selections {
+  margin-top: 40px;
+  text-align: center;
+}
+
+#selections h3 {
+  margin-bottom: 24px;
+  font-size: 1.6em;
+}
+
+.choice-btn {
+  display: block;
+  width: 80%;
+  max-width: 420px;
+  margin: 12px auto;
+
+  padding: 14px;
+  font-size: 1.1em;
+  border-radius: 12px;
+
+  background-color: #f2f2f2;
+  border: 2px solid #ccc;
+
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.choice-btn:hover {
+  background-color: #222;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.scene-card p {
+  font-size: 1.15em;     /* 기본보다 살짝 크게 */
+  line-height: 1.7;      /* 줄 간격 넉넉하게 */
+  margin: 0;
+  white-space: pre-line; /* \n 줄바꿈 그대로 살리기 */
+  letter-spacing: 0.02em;
+}
+.scene-card {
+  padding: 32px 36px;
+}
+.scene-card.active p::after {
+  content: "";
+  display: block;
+  margin-top: 24px;
+}
